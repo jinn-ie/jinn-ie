@@ -73,7 +73,7 @@
 
 <!-- 알고리즘 역량 -->
 ## ⚙️ Algorithm
-- YYYY.MM.DD <strong>PCCP Lv2 | 000점 - programmers</strong>
+- 2025.05.31<strong>PCCP Lv2 - programmers</strong>
 
 <!-- solved.ac 프로필 -->
 [![Solved.ac프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=lsj020724)](https://solved.ac/lsj020724)
