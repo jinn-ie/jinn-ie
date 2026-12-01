@@ -23,7 +23,6 @@
 
 <!-- 소개글 -->
 <p align='center'>
-  안녕하세요,<br>
   <strong>춤추는 감자입니다 🥔</strong>
   <!-- TODO: 한두 줄 소개 -->
 </p>
