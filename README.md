@@ -50,6 +50,7 @@
 <!-- AI -->
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
 </p>
 <!-- Tools -->
 <p>
@@ -66,7 +67,7 @@
 ## 💾 Projects
 |프로젝트|프로젝트설명|기간|주관처|참고|
 |:---:|:---:|:---:|:---:|:---:|
-|<strong>[Pitch Coach](https://github.com/scholar-star/private-pitch-coach)</strong>|카메라 · 마이크로 발표 연습을 분석해<br>코칭하는 AI 발표 연습 서비스|2026.08 ~ 2026.11|카카오테크<br>캠퍼스|프로젝트<br>우수상|
+|<strong>[Pitch Coach](https://github.com/scholar-star/private-pitch-coach)</strong>|카메라 · 마이크로 발표 연습을 분석해<br>코칭하는 AI 발표 연습 서비스|2026.08 ~ 2026.11|카카오테크<br>캠퍼스|프로젝트<br><strong>우수상</strong>|
 |<strong>[MealHub](https://github.com/24fall-capstone-mealhub/mealhub)</strong>|선호도 · 시간대 · 날씨 기반<br>AI 메뉴 추천 서비스|2024.12 ~ 2025.07|부산대학교|졸업과제|
 |<strong>[Unizer](https://github.com/jinn-ie/Unizer)</strong>|댄스 동아리 공간 예약 ·<br>곡별 가능 시간 · 셋리스트 도우미|2026.11 ~ 진행 중|개인||
 
@@ -83,11 +84,11 @@
   <li>2026.05 ~ 2026.11 <strong>카카오테크 캠퍼스 4기 - 카카오</strong></li>
 </ul>
 
-<!-- 자격증 (최신순) -->
+<!-- 자격증 -->
 ## 📜 Certificates
 <ul>
   <li>2025.06.13 <strong>정보처리기사 - 한국산업인력공단</strong></li>
-  <li>2026.06.27 <strong>OPIc(English) IH - ACTFL</strong></li>
   <li>2025.12.19 <strong>빅데이터분석기사 - 한국데이터산업진흥원</strong></li>
   <li>2025.09.19 <strong>SQL 개발자(SQLD) - 한국데이터산업진흥원</strong></li>
+  <li>2026.06.27 <strong>OPIc(English) IH - ACTFL</strong></li>
 </ul>
