@@ -59,18 +59,8 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
 </p>
-<!-- Studying (기존 README에 있던 공부 중인 기술) -->
-<p>
-  📚 <strong>Studying</strong>&nbsp;
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-</p>
-
-<!-- 사용한 언어 순위 카드 -->
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jinn-ie&layout=compact)
 
 <!-- GitHub Stats Card -->
-[![jinn-ie's GitHub stats](https://github-readme-stats.vercel.app/api?username=jinn-ie&show_icons=true)](https://github.com/jinn-ie)
 [![jinn-ie's GitHub stats](https://github-stats-extended.vercel.app/api?username=jinn-ie)](https://github.com/jinn-ie)
 
 <!-- 프로젝트 -->
