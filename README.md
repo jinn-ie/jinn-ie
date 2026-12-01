@@ -1,6 +1,6 @@
 <!-- header -->
 <p align='center'>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c286fa,100:d19dfb&height=200&section=header&text=jinn-ie&fontColor=ffffff&fontSize=50"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c286fa,100:d19dfb&height=200&section=header&text=jinn-ie's github&fontColor=ffffff&fontSize=50"/>
 </p>
 
 <!-- Contact badge -->
